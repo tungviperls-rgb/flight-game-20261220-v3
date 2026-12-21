@@ -1,0 +1,19 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Aurora Post — Mail Flight over the Snow Archipelago</title>
+<style>
+  html, body { margin: 0; padding: 0; height: 100%; overflow: hidden; background: #0a2e4a; }
+  #sky { display: block; width: 100vw; height: 100vh; cursor: crosshair; }
+  #fallback { position: fixed; inset: auto 12px 12px 12px; color: #dff3ff;
+    font: 14px/1.45 system-ui, sans-serif; text-shadow: 0 1px 3px #000; }
+</style>
+</head>
+<body>
+<canvas id="sky" width="1280" height="720"></canvas>
+<div id="fallback">Aurora Post needs JavaScript and a keyboard + mouse. Click the sky, then fly with the mouse or arrow keys.</div>
+<script type="module" src="./src/main.js"></script>
+</body>
+</html>
